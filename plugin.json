@@ -1,0 +1,17 @@
+{
+  "name": "Seedbank",
+  "manufacturer": "ECHOSCAPE",
+  "version": "1.0.0",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "EzfE",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/seedbank-arm32.so",
+  "file64": "VST/seedbank-arm64.so",
+  "description": "Seedbank: one-button generative synth. ROLL invents a genre-shaped idea (key, chords, lead, chords, bass, texture, drums, FX) that plays in sync with the MPC. Pads transpose. Pixel-screen visuals.",
+  "author": "ECHOSCAPE",
+  "url": "",
+  "license": "MIT"
+}
